@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gusti — Portofolio</title>
+  <meta name="description" content="Portofolio Gusti, web developer.">
+  <meta name="theme-color" content="#0B1020">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="boot" role="status">
+    <pre id="boot-log"></pre>
+    <div class="bar"><i></i></div>
+    <button id="boot-skip" class="btn">Lewati</button>
+  </div>
+
+  <div id="os">
+    <canvas id="wallpaper" aria-hidden="true"></canvas>
+    <aside id="widgets" aria-label="Widget"></aside>
+    <nav id="icons" aria-label="Ikon desktop"></nav>
+    <main id="windows"></main>
+
+    <div id="start-menu" hidden></div>
+    <footer id="taskbar">
+      <button id="start" class="start" aria-expanded="false" aria-controls="start-menu">START</button>
+      <div id="tasks"></div>
+      <button id="sfx" class="tray">Klik: ON</button>
+      <button id="to-simple" class="tray">Mode sederhana</button>
+      <time id="clock"></time>
+    </footer>
+  </div>
+
+  <div id="simple" hidden></div>
+
+  <noscript><p class="noscript">Aktifkan JavaScript untuk melihat portofolio ini.</p></noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/wallpaper.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
