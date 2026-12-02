@@ -132,7 +132,7 @@ const certDetail = c => `
   <button class="btn" data-cert-back>← Kembali ke folder</button>
   ${c.gambar
     ? `<img class="sheet" src="${esc(c.gambar)}" alt="${esc(c.judul)}">`
-    : `<div class="sheet"><b>PRATINJAU CONTOH</b><span>Gambar sertifikat belum ditambahkan</span></div>`}
+    : `<div class="sheet"><b>404 Not Found</b></div>`}
   <h3>${esc(
         c.judul
     )}</h3>

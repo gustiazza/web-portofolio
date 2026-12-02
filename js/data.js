@@ -59,21 +59,21 @@ const DATA = {
     // URL verifikasi.
     sertifikat: [
         {
-            judul: "Contoh Sertifikat Web Dasar",
-            penerbit: "Lembaga Contoh",
-            tahun: "2025",
+            judul: "404",
+            penerbit: "Not Found",
+            tahun: "",
             gambar: "",
             link: ""
         }, {
-            judul: "Contoh Sertifikat PHP",
-            penerbit: "Lembaga Contoh",
-            tahun: "2025",
+            judul: "404",
+            penerbit: "Not Found",
+            tahun: "",
             gambar: "",
             link: ""
         }, {
-            judul: "Contoh Sertifikat Database",
-            penerbit: "Lembaga Contoh",
-            tahun: "2026",
+            judul: "404",
+            penerbit: "Not Found",
+            tahun: "",
             gambar: "",
             link: ""
         }
